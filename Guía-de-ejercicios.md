@@ -14,4 +14,3 @@ Esta guía recopila y documenta los ejercicios desarrollados en el repositorio (
 | 06 | `ej06_suma_pares.py` | Acumula y suma únicamente los números pares dentro de un rango especificado. |
 | 07 | `ej07_fizzbuzz.py` | Implementación del algoritmo FizzBuzz: múltiplos de 3, de 5 y de ambos hasta un límite dado. |
 | 08 | `ej08_contrasena.py` | Sistema de autenticación con control de acceso limitado a 3 intentos máximos.  |
-
